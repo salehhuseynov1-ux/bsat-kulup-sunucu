@@ -1,0 +1,4 @@
+total 4.0K
+-rw-r--r-- 1 saleh saleh 449 Dec  1 15:29 kulup-2026-12-01.tar.gz
+drwxrwxr-x saleh/kulup       0 2026-12-01 15:22 srv/kulup/
+-rw-r--r-- saleh/saleh     377 2026-12-01 15:25 srv/kulup/index.html
