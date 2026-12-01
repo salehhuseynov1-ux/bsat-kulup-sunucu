@@ -1,0 +1,2 @@
+drwxrwxr-x 2 saleh kulup 4096 Dec  1 15:09 /srv/kulup
+kulup:x:1001:saleh
